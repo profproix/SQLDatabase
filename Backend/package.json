@@ -1,0 +1,22 @@
+{
+  "name": "express_rest_api",
+  "version": "1.0.0",
+  "description": "Restful API ",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "test",
+    "start": "nodemon server/index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
